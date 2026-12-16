@@ -1,0 +1,11 @@
+
+# Private runtime configuration and credentials
+.env
+.env.*
+!.env.example
+*.private.json
+**/key.json
+**/service-account*.json
+**/cookies*.json
+**/Cookies*.json
+__pycache__/
